@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 234" width="900" height="234" role="img" aria-labelledby="title description">
+<title id="title">Elapsed time on a full Linux socket pair</title>
+<desc id="description">With a 40 millisecond deadline the baseline took a median of 376 ms. Both corrected versions took 40 ms. Five runs per revision.</desc>
+<rect width="900" height="234" rx="10" fill="#f3f7fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#102c42">
+<text x="25" y="34" font-size="19" font-weight="bold">Time to return from a full socket</text>
+<text x="873" y="34" text-anchor="end" font-size="14" fill="#435c71">Median of 5 runs per revision</text>
+<text x="25" y="87" font-size="16">Before fix</text>
+<rect x="142" y="71" width="620" height="22" rx="3" fill="#e1e9ef"/>
+<rect x="142" y="71" width="582.8000000000001" height="22" rx="3" fill="#526e89"/>
+<text x="873" y="88" text-anchor="end" font-weight="bold" font-size="17">376 ms</text>
+<text x="25" y="132" font-size="16">Fix alone</text>
+<rect x="142" y="116" width="620" height="22" rx="3" fill="#e1e9ef"/>
+<rect x="142" y="116" width="62.0" height="22" rx="3" fill="#007765"/>
+<text x="873" y="133" text-anchor="end" font-weight="bold" font-size="17">40 ms</text>
+<text x="25" y="177" font-size="16">PR head</text>
+<rect x="142" y="161" width="620" height="22" rx="3" fill="#e1e9ef"/>
+<rect x="142" y="161" width="62.0" height="22" rx="3" fill="#007765"/>
+<text x="873" y="178" text-anchor="end" font-weight="bold" font-size="17">40 ms</text>
+<line x1="204" x2="204" y1="55" y2="194" stroke="#a9401e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="204" y="215" fill="#9b3819" text-anchor="middle" font-size="14">40 ms requested</text>
+<text x="873" y="215" text-anchor="end" fill="#435c71" font-size="14">Linux socket timeout 350 ms</text>
+</g>
+</svg>
